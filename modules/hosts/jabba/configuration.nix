@@ -6,7 +6,7 @@
   flake.nixosModules.host-jabba = moduleWithSystem ({self', ...}: {pkgs, ...}: {
     imports = with self.nixosModules; [
       ./_hardware-configuration.nix
-      ../../../nasModules
+      nas
       jellyfin
       pihole
       servarr
