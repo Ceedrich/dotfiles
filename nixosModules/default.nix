@@ -1,6 +1,0 @@
-{...}: {
-  imports = [
-    ./homelab
-    ./logoutCommands.nix
-  ];
-}

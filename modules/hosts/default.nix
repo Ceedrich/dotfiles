@@ -25,7 +25,8 @@
           };
           modules =
             [
-              ../../nixosModules
+              self.nixosModules.homelab
+              self.nixosModules.logoutCommands
               self.nixosModules.system-core
               self.nixosModules."host-${hostname}"
               {
