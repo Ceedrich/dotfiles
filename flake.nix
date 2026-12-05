@@ -26,11 +26,6 @@
       flake = false;
     };
 
-    catppuccin-hyprland = {
-      url = "github:catppuccin/hyprland/v1.3";
-      flake = false;
-    };
-
     # Wrapper requires commit b5c0b33e78a7a625d858edb0c7f6e3fd127579ba
     hyprsunset.url = "github:hyprwm/hyprsunset";
 
