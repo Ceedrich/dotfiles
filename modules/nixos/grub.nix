@@ -4,6 +4,7 @@
     lib,
     ...
   }: {
+    boot.loader.timeout = 2;
     boot.loader.grub = let
       catppuccinGrub = config.catppuccin.sources.grub.overrideAttrs {
         patchPhase = ''
