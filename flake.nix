@@ -43,13 +43,13 @@
     flake-parts.url = "github:hercules-ci/flake-parts";
     import-tree.url = "github:vic/import-tree";
 
-    hyprland.url = "github:hyprwm/hyprland/v0.56.1";
+    hyprland.url = "github:hyprwm/hyprland/v0.57.2";
     hyprland-scroll-overview = {
       url = "github:yayuuu/hyprland-scroll-overview";
       inputs.hyprland.follows = "hyprland";
     };
     hyprland-plugins = {
-      url = "github:hyprwm/hyprland-plugins/v0.56.0";
+      url = "github:hyprwm/hyprland-plugins/v0.57.0";
       inputs.hyprland.follows = "hyprland";
     };
 
