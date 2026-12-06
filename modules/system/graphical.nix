@@ -22,6 +22,7 @@
       rofi
       spotify
       zathura
+      printing
     ];
     config = {
       home-manager.sharedModules = [
@@ -103,7 +104,6 @@
       # environment.etc."firefox/policies/policies.json".target = "librewolf/policies/policies.json";
       services = {
         tailscale.tray.enable = mkDefault true;
-        printing.enable = mkDefault true;
       };
     };
   });
