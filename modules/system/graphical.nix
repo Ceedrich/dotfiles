@@ -12,17 +12,19 @@
     inherit (lib) mkDefault;
   in {
     imports = with self.nixosModules; [
+      aseprite
       firefox
       flatpak
       gtk
-      nextcloud-client
       hypr-cshell
+      java
       ly
+      nextcloud-client
       power-menu
+      printing
       rofi
       spotify
       zathura
-      printing
     ];
     config = {
       home-manager.sharedModules = [

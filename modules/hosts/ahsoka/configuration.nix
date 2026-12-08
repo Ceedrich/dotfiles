@@ -15,18 +15,12 @@
     environment.systemPackages = with pkgs; [
       lact
       clinfo
-      # jetbrains.idea-oss
       jdk25
       prismlauncher
 
-      aseprite
       handbrake
       ldtk
       tiled
-    ];
-
-    allowedUnfree = [
-      "aseprite"
     ];
 
     hardware.graphics = {
