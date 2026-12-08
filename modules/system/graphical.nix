@@ -23,6 +23,7 @@
       spotify
       zathura
       printing
+      java
     ];
     config = {
       home-manager.sharedModules = [
