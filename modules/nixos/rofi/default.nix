@@ -27,8 +27,8 @@ in {
           rofi-nerdy
           rofi-games
         ];
-        terminal = with config.ceedrich.standardPrograms.terminal; lib.mkIf (command != null) command;
-        extraConfig = {
+        settings = {
+          terminal = with config.ceedrich.standardPrograms.terminal; lib.mkIf (command != null) command;
           kb-row-down = "Down,Control+j";
           kb-row-up = "Up,Control+k";
           kb-remove-to-eol = "";

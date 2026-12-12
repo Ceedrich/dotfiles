@@ -28,6 +28,7 @@
       home-manager.sharedModules = [
         {
           xdg.userDirs = {
+            setSessionVariables = true;
             enable = true;
             createDirectories = true;
             desktop = null;
