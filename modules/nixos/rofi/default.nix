@@ -61,6 +61,7 @@ in {
           "games.rasi"
           "fullscreen.rasi"
           "drawer.rasi"
+          "input_only.rasi"
         ]
         // {
           "rofi/themes/catppuccin-mocha.rasi".text = config'.flake.catppuccin.colorsRasi;
