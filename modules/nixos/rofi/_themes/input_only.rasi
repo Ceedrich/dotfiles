@@ -1,0 +1,54 @@
+@import "catppuccin-mocha"
+
+* {
+  font: "JetBrains Mono Nerd Font 14";
+  background-color: transparent;
+  text-color: @text;
+  clr-background: @base-90;
+}
+
+window {
+  border-radius: 1.5em;
+  anchor: north;
+  location: north;
+  y-offset: 20%;
+}
+
+mainbox {
+  border-radius: 1.5em;
+  padding: 1em;
+
+  background-color: @clr-background;
+
+  // Simulated box-shadow
+  border: 3px;
+  border-color: @mauve;
+
+  children: ["inputbar"]; // TODO: add title
+}
+
+textbox {
+  padding: 1em;
+  background-color: @clr-background;
+}
+
+// Inputs
+inputbar {
+  padding: 0em 0.5em;
+
+  text-color: @text;
+
+  children: [ "prompt", "textbox-colon","entry" ];
+}
+
+prompt {
+  text-color: @subtext0;
+}
+
+textbox-colon {
+  margin: 0 0.25em 0 0 ;
+  expand: false;
+
+  str: ":";
+  text-color: @subtext0;
+}

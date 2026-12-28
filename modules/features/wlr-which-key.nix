@@ -48,6 +48,24 @@
             cmd = "cliphist list | rofi -dmenu -i -p 'Clipboard' -display-columns 2 | cliphist decode | wl-copy";
           }
           {
+            key = "C";
+            desc = "󱉧 Copy text to clipbaord";
+            cmd = let
+              script = pkgs.writeShellApplication {
+                name = "rofi-copy";
+                text = ''
+                  # initial call
+                  if (( ROFI_RETV == 0 )); then
+                    printf "\0prompt\x1fCopy to clipboard\n"
+                  # custom entry
+                  elif (( ROFI_RETV == 2 )); then
+                    printf '%s' "$ROFI_INPUT" | wl-copy
+                  fi
+                '';
+              };
+            in ''rofi -show copy -modes "copy:${lib.getExe script}" -theme input_only'';
+          }
+          {
             key = "e";
             desc = " Emojis";
             cmd = "rofi -show emoji";
