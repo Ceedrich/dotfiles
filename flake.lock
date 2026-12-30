@@ -92,11 +92,11 @@
     "cshell": {
       "flake": false,
       "locked": {
-        "lastModified": 1791997921,
-        "narHash": "sha256-pn1xGZsXWBtuc/IgX6LErGh57EvbcZM4RN6cQW1MEyE=",
+        "lastModified": 1796726322,
+        "narHash": "sha256-n4h+TTastcJQ2pxEQh/hcCmmUk78OGjRyTJmBB0nh6c=",
         "owner": "Ceedrich",
         "repo": "cshell-qs",
-        "rev": "9465fbdcad2cd8a9d6729102250d18459ad17e7d",
+        "rev": "6b8e67ce6a7a2e01a850f536421516a5910f5d66",
         "type": "github"
       },
       "original": {

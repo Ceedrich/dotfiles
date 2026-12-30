@@ -17,7 +17,6 @@
           rm -rf $out/share/applications/rofi-theme-selector.desktop
         '';
     });
-    hyprshutdown = inputs.nixpkgs-unstable.legacyPackages.${system}.hyprshutdown;
     makeModrinthPrefetcher = final.callPackage ./_modrinth-prefetch.nix {};
   };
 }
