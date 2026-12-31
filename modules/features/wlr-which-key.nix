@@ -86,6 +86,21 @@
             cmd = "${lib.getExe self'.packages.hyprland-focus-mode} toggle";
           }
           {
+            key = "P";
+            desc = "Color Picker";
+            cmd = let
+              picker = pkgs.writeShellApplication {
+                name = "picker";
+                runtimeInputs = with pkgs; [hyprpicker wl-clipboard libnotify];
+                text = ''
+                  color="$(hyprpicker)"
+                  printf '%s' "$color" | wl-copy
+                  notify-send "Color Picker" "Copied color '$color' to clipboard"
+                '';
+              };
+            in "${lib.getExe picker}";
+          }
+          {
             key = "o";
             desc = "󰈔 Open Files";
             submenu = [
