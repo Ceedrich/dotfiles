@@ -141,6 +141,7 @@ rebuild() {
     fatal-noexit "Build failed!" $'\n'"inspect the file ${BOLD}nixos-switch.log${RST} for further information";
     info "resetting HEAD"
     git reset --hard HEAD~ 
+    notify-send "System rebuild" "Build failed"
     exit 1
   }
 
