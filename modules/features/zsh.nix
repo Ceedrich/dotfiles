@@ -38,6 +38,7 @@
 
         # git
         gst = "git status";
+        gsti = "watch -c -n1 'git -c color.ui=always status'";
         gd = "git diff";
         ga = "git add";
         gc = "git commit";
